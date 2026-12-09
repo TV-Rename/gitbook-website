@@ -2,7 +2,7 @@
 
 * [TV & Movie Rename](README.md)
 
-## Guides
+## <i class="fa-map">:map:</i> Guides
 
 * [Quick Start Guide](guides/quick-start-guide.md)
 * [Key Features](guides/features/README.md)
@@ -13,7 +13,7 @@
   * [Automating](guides/features/automating.md)
   * [Exporting](guides/features/exporting.md)
 
-## User Guide <a href="#main" id="main"></a>
+## <i class="fa-book-medical">:book-medical:</i> User Guide <a href="#main" id="main"></a>
 
 * [Movies](main/movies.md)
 * [TV Shows](main/my-tv-shows.md)
@@ -22,7 +22,7 @@
 * [Display / View](main/display-view.md)
 * [Other](main/other.md)
 
-## Menu Guide <a href="#menu" id="menu"></a>
+## <i class="fa-list-dropdown">:list-dropdown:</i> Menu Guide <a href="#menu" id="menu"></a>
 
 * [File Menu](menu/file-menu.md)
 * [Options Menu](menu/options-menu/README.md)
@@ -74,14 +74,14 @@
 * [Beta Menu](menu/beta-menu.md)
 * [Help Menu](menu/help-menu.md)
 
-## Technical Guide <a href="#technical" id="technical"></a>
+## <i class="fa-gears">:gears:</i> Technical Guide <a href="#technical" id="technical"></a>
 
 * [Command Line](technical/command-line.md)
 * [Logs & Configuration Files](technical/logs-and-configuration.md)
 * [Development](technical/development.md)
 * [Credits](technical/credits.md)
 
-## Help & Support
+## <i class="fa-comment-question">:comment-question:</i> Help & Support
 
 * [Logs](help-and-support/keyboard-shortcuts.md)
 * [Troubleshooting](help-and-support/troubleshooting.md)
