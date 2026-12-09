@@ -6,9 +6,9 @@ The status bar runs along the bottom of the main window.
 
 On the left it shows the next episode due to air from the shows in your library, how long until it airs, and the day and time it airs, for example:
 
-`Next airing: Judy Justice.S04E111, 0d 10h (Mon, 4:00 AM)`
+`Next airing: The Amazing Race - S39E11 - Woman of My Word, 2 days, 11 hours (Wed, 9:30 PM)`
 
-Here the episode airs in 0 days and 10 hours, on Monday at 4:00 AM in your own time zone. If nothing is due to air it shows `Next airing: ---`.
+Here the episode airs in 2 days and 11 hours, on Wednesday at 9:30 PM in your own time zone. If nothing is due to air it shows `Next airing: ---`.
 
 On the right it shows what TV Rename is doing with the data sources (TheTVDB, TMDB and TVmaze):
 

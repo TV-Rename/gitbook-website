@@ -15,7 +15,7 @@ The Display tab changes how TV Rename looks. It doesn’t change what scans do.
 * **Seasons name** and **Leading 0 on Season numbers** – control season labels on TV Shows.
 * **Show Accessibility Options** – adds a **Context Menu** button to TV Shows, Movies, Scan and Schedule.
 * **Show Basic Show Details** – uses the older right-panel layout.
-* **Use Colours on Schedule** – colours episodes by air date.
+* **Use Colours on Schedule** – colours episodes by air date in the Schedule list, and the day headings in the [Guide](../../main/when-to-watch.md#guide).
 
 ### Show Colouring
 
